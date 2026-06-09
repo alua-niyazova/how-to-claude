@@ -1,0 +1,141 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders segments + legend 1`] = `
+<View>
+  <View
+    style={
+      [
+        {
+          "backgroundColor": "#F0E8F5",
+          "borderRadius": 5,
+          "flexDirection": "row",
+          "overflow": "hidden",
+        },
+        {
+          "height": 10,
+        },
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "backgroundColor": "#571A64",
+          "flex": 0.2857142857142857,
+        }
+      }
+    />
+    <View
+      style={
+        {
+          "backgroundColor": "#8B2BA0",
+          "flex": 0.7142857142857143,
+        }
+      }
+    />
+  </View>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "flexWrap": "wrap",
+        "gap": 12,
+        "marginTop": 8,
+      }
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 6,
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 3,
+              "height": 10,
+              "width": 10,
+            },
+            {
+              "backgroundColor": "#571A64",
+            },
+          ]
+        }
+      />
+      <Text
+        style={
+          {
+            "color": "#0D0517",
+            "fontSize": 12,
+            "fontWeight": "600",
+          }
+        }
+      >
+        Meals
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#9CA3AF",
+            "fontSize": 11,
+          }
+        }
+      >
+        29
+        %
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 6,
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 3,
+              "height": 10,
+              "width": 10,
+            },
+            {
+              "backgroundColor": "#8B2BA0",
+            },
+          ]
+        }
+      />
+      <Text
+        style={
+          {
+            "color": "#0D0517",
+            "fontSize": 12,
+            "fontWeight": "600",
+          }
+        }
+      >
+        Travel
+      </Text>
+      <Text
+        style={
+          {
+            "color": "#9CA3AF",
+            "fontSize": 11,
+          }
+        }
+      >
+        71
+        %
+      </Text>
+    </View>
+  </View>
+</View>
+`;

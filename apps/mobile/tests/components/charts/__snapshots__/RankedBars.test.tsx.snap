@@ -1,0 +1,136 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`renders one row per entry 1`] = `
+<View
+  style={
+    {
+      "gap": 12,
+    }
+  }
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "gap": 8,
+      }
+    }
+  >
+    <Text
+      numberOfLines={1}
+      style={
+        {
+          "color": "#0D0517",
+          "fontSize": 13,
+          "fontWeight": "600",
+          "width": 90,
+        }
+      }
+    >
+      Alice
+    </Text>
+    <View
+      style={
+        {
+          "backgroundColor": "#F0E8F5",
+          "borderRadius": 999,
+          "flex": 1,
+          "height": 10,
+          "overflow": "hidden",
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 999,
+              "height": "100%",
+            },
+            {
+              "backgroundColor": "#571A64",
+              "width": "100%",
+            },
+          ]
+        }
+      />
+    </View>
+    <Text
+      style={
+        {
+          "color": "#6B7280",
+          "fontSize": 11,
+          "fontWeight": "700",
+          "textAlign": "right",
+          "width": 60,
+        }
+      }
+    >
+      HK$500
+    </Text>
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "gap": 8,
+      }
+    }
+  >
+    <Text
+      numberOfLines={1}
+      style={
+        {
+          "color": "#0D0517",
+          "fontSize": 13,
+          "fontWeight": "600",
+          "width": 90,
+        }
+      }
+    >
+      Bob
+    </Text>
+    <View
+      style={
+        {
+          "backgroundColor": "#F0E8F5",
+          "borderRadius": 999,
+          "flex": 1,
+          "height": 10,
+          "overflow": "hidden",
+        }
+      }
+    >
+      <View
+        style={
+          [
+            {
+              "borderRadius": 999,
+              "height": "100%",
+            },
+            {
+              "backgroundColor": "#571A64",
+              "width": "50%",
+            },
+          ]
+        }
+      />
+    </View>
+    <Text
+      style={
+        {
+          "color": "#6B7280",
+          "fontSize": 11,
+          "fontWeight": "700",
+          "textAlign": "right",
+          "width": 60,
+        }
+      }
+    >
+      HK$250
+    </Text>
+  </View>
+</View>
+`;

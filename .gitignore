@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Env files (keep examples)
+.env
+.env.local
+.env.development
+.env.production
+.env*.local
+!.env.example
+!.env.local.example
+
+# Build output
+dist/
+build/
+.next/
+.expo/
+web-build/
+coverage/
+*.tsbuildinfo
+
+# Native
+/apps/mobile/ios
+/apps/mobile/android
+**/ios/Pods/
+**/android/.gradle/
+
+# Next.js
+**/.next/
+**/.turbo/
+
+# Playwright artifacts
+**/test-results/
+**/playwright-report/
+**/recording-output/
+
+# macOS
+.DS_Store
+
+# Logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*

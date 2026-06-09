@@ -1,0 +1,302 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Sparkline renders 6 labels for 6 months 1`] = `
+<View>
+  <RNSVGSvgView
+    align="xMidYMid"
+    bbHeight={100}
+    bbWidth="100%"
+    focusable={false}
+    height={100}
+    meetOrSlice={0}
+    minX={0}
+    minY={0}
+    style={
+      [
+        {
+          "backgroundColor": "transparent",
+          "borderWidth": 0,
+        },
+        {
+          "flex": 0,
+          "height": 100,
+          "width": "100%",
+        },
+      ]
+    }
+    vbHeight={100}
+    vbWidth={320}
+    width="100%"
+  >
+    <RNSVGGroup
+      fill={
+        {
+          "payload": 4278190080,
+          "type": 0,
+        }
+      }
+    >
+      <RNSVGPath
+        d="M 12,92 L 71.2,75.2 L 130.4,58.4 L 189.6,41.6 L 248.8,24.799999999999997 L 308,8"
+        fill={null}
+        propList={
+          [
+            "fill",
+            "stroke",
+            "strokeWidth",
+          ]
+        }
+        stroke={
+          {
+            "payload": 4283898468,
+            "type": 0,
+          }
+        }
+        strokeWidth={2}
+      />
+      <RNSVGCircle
+        cx={12}
+        cy={92}
+        fill={
+          {
+            "payload": 4283898468,
+            "type": 0,
+          }
+        }
+        propList={
+          [
+            "fill",
+          ]
+        }
+        r={3}
+      />
+      <RNSVGCircle
+        cx={71.2}
+        cy={75.2}
+        fill={
+          {
+            "payload": 4283898468,
+            "type": 0,
+          }
+        }
+        propList={
+          [
+            "fill",
+          ]
+        }
+        r={3}
+      />
+      <RNSVGCircle
+        cx={130.4}
+        cy={58.4}
+        fill={
+          {
+            "payload": 4283898468,
+            "type": 0,
+          }
+        }
+        propList={
+          [
+            "fill",
+          ]
+        }
+        r={3}
+      />
+      <RNSVGCircle
+        cx={189.6}
+        cy={41.6}
+        fill={
+          {
+            "payload": 4283898468,
+            "type": 0,
+          }
+        }
+        propList={
+          [
+            "fill",
+          ]
+        }
+        r={3}
+      />
+      <RNSVGCircle
+        cx={248.8}
+        cy={24.799999999999997}
+        fill={
+          {
+            "payload": 4283898468,
+            "type": 0,
+          }
+        }
+        propList={
+          [
+            "fill",
+          ]
+        }
+        r={3}
+      />
+      <RNSVGCircle
+        cx={308}
+        cy={8}
+        fill={
+          {
+            "payload": 4283898468,
+            "type": 0,
+          }
+        }
+        propList={
+          [
+            "fill",
+          ]
+        }
+        r={3}
+      />
+    </RNSVGGroup>
+  </RNSVGSvgView>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "justifyContent": "space-between",
+        "marginTop": 4,
+        "paddingHorizontal": 12,
+      }
+    }
+  >
+    <Text
+      style={
+        {
+          "color": "#9CA3AF",
+          "fontSize": 10,
+          "fontWeight": "600",
+        }
+      }
+    >
+      M1
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#9CA3AF",
+          "fontSize": 10,
+          "fontWeight": "600",
+        }
+      }
+    >
+      M2
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#9CA3AF",
+          "fontSize": 10,
+          "fontWeight": "600",
+        }
+      }
+    >
+      M3
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#9CA3AF",
+          "fontSize": 10,
+          "fontWeight": "600",
+        }
+      }
+    >
+      M4
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#9CA3AF",
+          "fontSize": 10,
+          "fontWeight": "600",
+        }
+      }
+    >
+      M5
+    </Text>
+    <Text
+      style={
+        {
+          "color": "#9CA3AF",
+          "fontSize": 10,
+          "fontWeight": "600",
+        }
+      }
+    >
+      M6
+    </Text>
+  </View>
+</View>
+`;
+
+exports[`Sparkline renders with empty data without crashing 1`] = `
+<View>
+  <RNSVGSvgView
+    align="xMidYMid"
+    bbHeight={100}
+    bbWidth="100%"
+    focusable={false}
+    height={100}
+    meetOrSlice={0}
+    minX={0}
+    minY={0}
+    style={
+      [
+        {
+          "backgroundColor": "transparent",
+          "borderWidth": 0,
+        },
+        {
+          "flex": 0,
+          "height": 100,
+          "width": "100%",
+        },
+      ]
+    }
+    vbHeight={100}
+    vbWidth={320}
+    width="100%"
+  >
+    <RNSVGGroup
+      fill={
+        {
+          "payload": 4278190080,
+          "type": 0,
+        }
+      }
+    >
+      <RNSVGPath
+        d=""
+        fill={null}
+        propList={
+          [
+            "fill",
+            "stroke",
+            "strokeWidth",
+          ]
+        }
+        stroke={
+          {
+            "payload": 4283898468,
+            "type": 0,
+          }
+        }
+        strokeWidth={2}
+      />
+    </RNSVGGroup>
+  </RNSVGSvgView>
+  <View
+    style={
+      {
+        "flexDirection": "row",
+        "justifyContent": "space-between",
+        "marginTop": 4,
+        "paddingHorizontal": 12,
+      }
+    }
+  />
+</View>
+`;
